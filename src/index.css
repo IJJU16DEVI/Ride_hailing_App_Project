@@ -1,0 +1,46 @@
+:root {
+  --primary: #00a86b;
+  --dark: #0b3d2e;
+}
+
+body {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  background: #f7faf8;
+  min-height: 100vh;
+}
+
+.brand-logo {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--dark);
+}
+.brand-logo span {
+  color: var(--primary);
+}
+
+.hero-section {
+  background: linear-gradient(135deg, #0b3d2e 0%, #087f52 50%, #00a86b 100%);
+  padding: 4rem 0;
+}
+
+.btn-success {
+  background-color: var(--primary) !important;
+  border-color: var(--primary) !important;
+}
+.btn-success:hover {
+  background-color: #087f52 !important;
+  border-color: #087f52 !important;
+}
+
+.letter-spacing {
+  letter-spacing: 0.3em;
+}
+
+.min-vh-100 {
+  min-height: 100vh;
+}
+
+.form-control:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 0.2rem rgba(0, 168, 107, 0.2);
+}
